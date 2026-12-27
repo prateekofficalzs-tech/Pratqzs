@@ -1,17 +1,17 @@
 <!doctype html>
-<html lang="en" data-palette="golden"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Pratqzs : Tools/Utilities</title>
-<meta name="description" content="Pratqzs : Tools/Utilities. Free toolbox and portfolio of Prateek Pandey, an aspiring AI/ML developer. 10 private, in-browser tools: scientific calculator, photo editor, PDF &amp; DOCX studio, exam photo resizer, bulk image converter, PDF merge/split, QR &amp; UPI generator and more.">
+<html lang="en" data-palette="noir"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Pratqzs : Tools/Utilities</title>
+<meta property="og:title" content="Pratqzs : Tools/Utilities"><meta property="og:description" content="Free in-browser tools and projects by Prateek Pandey."><meta property="og:type" content="website">
+<meta name="description" content="Pratqzs : Tools/Utilities. Free toolbox and portfolio of Prateek Pandey, an aspiring AI/ML developer. 11 private, in-browser tools: ID copy shield, scientific calculator, photo editor, PDF &amp; DOCX studio, exam photo resizer, bulk image converter, PDF merge/split, QR &amp; UPI generator and more.">
 <link rel="icon" type="image/avif" href="https://user80211.na.imgto.link/public/20261221/cd76b1fcf3fd245af535aeaa-gemini-generated-image-95d4919e7479fee5.avif"><link rel="apple-touch-icon" href="https://user80211.na.imgto.link/public/20261221/cd76b1fcf3fd245af535aeaa-gemini-generated-image-95d4919e7479fee5.avif">
 <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Mrs+Saint+Delafield&display=swap" rel="stylesheet">
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
-<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/pdf-lib/1.17.1/pdf-lib.min.js"></script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js"></script>
+<script defer src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+<script defer src="https://cdnjs.cloudflare.com/ajax/libs/pdf-lib/1.17.1/pdf-lib.min.js"></script>
+<script defer src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcode-generator/1.4.4/qrcode.min.js"></script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/mammoth/1.6.0/mammoth.browser.min.js"></script>
-<script src="https://accounts.google.com/gsi/client" async defer></script>
+<script defer src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+<script defer src="https://cdnjs.cloudflare.com/ajax/libs/mammoth/1.6.0/mammoth.browser.min.js"></script>
 <style>
 :root{--bg:#0b0d13;--panel:rgba(22,25,38,.7);--line:rgba(255,255,255,.1);--ink:#f4f5fa;--muted:#9aa1b3;--accent:#a89bff;--cyan:#81e5ed;--shadow:0 30px 80px #0008;--b1:#6f5cff;--b2:#19b6c8;--b3:#b24cff;color-scheme:dark}
 :root[data-theme=light]{--bg:#f3f4fb;--panel:rgba(255,255,255,.75);--line:rgba(23,25,39,.1);--ink:#171927;--muted:#5d6579;--accent:#6a58f0;--cyan:#0b8fa0;--shadow:0 30px 80px #2a306a22;color-scheme:light}
@@ -364,15 +364,46 @@ html,body{overflow-x:clip}
 .x-banner{height:clamp(160px,27vw,310px)}
 .tx-blob{box-shadow:0 40px 80px -40px hsl(var(--h) 80% 45%/.8),inset 0 1px 0 #fff8}
 .x-banner{height:clamp(140px,19vw,230px)}
-</style></head><body>
+</style><style>@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@700&display=swap');
+:root[data-palette=noir]:not([data-theme=light]){--bg:#0b0a0a;--panel:rgba(24,22,19,.8);--line:rgba(232,176,75,.15);--ink:#f4efe6;--muted:#a39d92;--accent:#e8b04b;--cyan:#f3cf85;--b1:#8a6424;--b2:#e8b04b;--b3:#5a431c}
+:root[data-palette=noir][data-theme=light]{--bg:#f8f4ec;--panel:rgba(255,253,248,.85);--line:rgba(90,65,20,.15);--ink:#171410;--muted:#6b6357;--accent:#946312;--cyan:#7a5410;--b1:#c9952f;--b2:#e8c57a;--b3:#8a6424}
+:root[data-palette=noir] .aurora i{opacity:.08}
+.in-wrap{min-height:78vh;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;max-width:900px}
+.in-eye{color:var(--accent);letter-spacing:.3em;font-weight:600;font-size:14px}
+#p-intro h1{font:700 clamp(40px,min(6vw,10.5vh),84px)/1.08 'Space Grotesk',Manrope,sans-serif;letter-spacing:-.025em;margin:18px 0 26px}
+#p-intro em{font-style:normal;color:var(--accent);text-shadow:0 0 34px color-mix(in srgb,var(--accent) 55%,transparent)}
+.in-sub{color:var(--muted);font-size:clamp(16px,1.6vw,21px);line-height:1.65;max-width:640px}
+.in-cta{display:flex;flex-wrap:wrap;gap:16px;margin-top:40px}
+.in-btn{padding:16px 30px;border-radius:10px;border:1px solid var(--line);color:var(--ink);font-weight:600;text-decoration:none;transition:translate .2s}.in-btn:hover{translate:0 -3px}
+.in-btn.gold{background:var(--accent);color:var(--bg)}
+#in-net{position:fixed;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none;display:none;background:linear-gradient(90deg,color-mix(in srgb,var(--ink) 5%,transparent) 1px,#0000 1px) 0 0/150px 150px,linear-gradient(color-mix(in srgb,var(--ink) 5%,transparent) 1px,#0000 1px) 0 0/150px 150px,var(--bg)}
+body:has(#p-intro.active) #in-net{display:block}body:has(#p-intro.active) .x-sky,body:has(#p-intro.active) .aurora{visibility:hidden}
+@media(min-width:900px) and (max-width:1600px){.nav .btn .t,.nav .kbd{display:none}.navlinks{gap:0}}
+@media print{#in-net{display:none!important}}</style><style>#in-net{background:radial-gradient(ellipse 50% 55% at 65% 40%,color-mix(in srgb,var(--accent) 9%,transparent),#0000)}
+#in-grid{position:fixed;inset:0;z-index:-1;pointer-events:none;display:none;background:linear-gradient(90deg,color-mix(in srgb,var(--ink) 11%,transparent) 1px,#0000 1px) 0 0/120px 120px,linear-gradient(color-mix(in srgb,var(--ink) 11%,transparent) 1px,#0000 1px) 0 0/120px 120px;-webkit-mask-image:radial-gradient(ellipse 45% 55% at 18% 25%,#000,#0000),radial-gradient(ellipse 35% 45% at 78% 18%,#000d,#0000),radial-gradient(ellipse 45% 40% at 58% 82%,#000,#0000),radial-gradient(ellipse 25% 35% at 98% 68%,#000c,#0000);mask-image:radial-gradient(ellipse 45% 55% at 18% 25%,#000,#0000),radial-gradient(ellipse 35% 45% at 78% 18%,#000d,#0000),radial-gradient(ellipse 45% 40% at 58% 82%,#000,#0000),radial-gradient(ellipse 25% 35% at 98% 68%,#000c,#0000)}
+body:has(#p-intro.active) #in-grid{display:block}@media print{#in-grid{display:none!important}}:root[data-palette=noir] body:has(#p-intro.active) .x-sky{visibility:visible}</style><style>#p-intro .in-wrap{max-width:1100px}.in-h{margin:72px 0 20px}.in-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(240px,100%),1fr));gap:16px;width:100%;margin-bottom:40px}
+.in-card{display:flex;flex-direction:column;gap:10px;padding:20px;border-radius:18px;border:1px solid var(--line);background:var(--panel);color:var(--ink);text-decoration:none;transition:translate .25s,border-color .25s}
+.in-card:hover,.in-card:focus-visible{translate:0 -5px;border-color:var(--accent)}.in-card i{font-style:normal;color:var(--accent);margin-right:8px}.in-card span{color:var(--muted);font-size:14px;line-height:1.6}.in-card u{margin-top:auto;text-decoration:none;color:var(--accent);font-weight:600;font-size:14px}</style><style>@media(max-width:600px){
+.nav{gap:4px;padding:6px}.nav .brand{font-size:0;gap:0;margin-right:auto}.nav .brand span:not(.mark){display:none}.nav .brand .mark{font-size:14px}
+.nav .iconbtn,.nav .btn{flex:none;width:40px;height:40px;min-width:40px;padding:0;justify-content:center}.nav .btn .t,.nav .kbd{display:none}
+.in-wrap{min-height:0;padding-top:24px}.in-eye{font-size:12px;letter-spacing:.18em}.in-sub{margin:0}.in-cta{width:100%;gap:10px;margin-top:24px}.in-btn{flex:1 1 40%;text-align:center;padding:14px 12px}.in-btn.gold{flex-basis:100%}
+.in-h{margin:48px 0 16px}.in-card{padding:16px}
+input,select,textarea{font-size:16px!important}
+.box,.stat,.card,.nav,.in-card{backdrop-filter:none;-webkit-backdrop-filter:none}.nav{background-color:var(--bg)}
+.chipbtn{min-height:42px}.x-banner{margin-top:16px;border-radius:22px}}</style></head><body>
 <div class="aurora" aria-hidden="true"><i></i><i></i><i></i></div><div class="gridbg" aria-hidden="true"></div>
 <aside class="side" id="side" aria-label="Site navigation"></aside><div class="scrim" id="scrim"></div>
 <div class="wrap">
 <nav class="nav"><button class="iconbtn menu" id="menu" aria-label="Open menu">☰</button><a class="brand" href="#home"><span class="mark"><img src="https://user80211.na.imgto.link/public/20261221/cd76b1fcf3fd245af535aeaa-gemini-generated-image-95d4919e7479fee5.avif" alt="Pratqzs logo" width="78" height="78"></span>prateek<span style="color:var(--muted)">.dev</span></a>
-<div class="navlinks" id="navlinks"><a href="#home" data-s="home">Home</a><a href="#tools" data-s="tools">Tools</a><a href="#history" data-s="history">History</a><a href="#projects" data-s="projects">Projects</a><a href="#resume" data-s="resume">Résumé</a><a href="#about" data-s="about">About</a><a href="#contact" data-s="contact">Contact</a></div>
+<div class="navlinks" id="navlinks"><a href="#intro" data-s="intro">Introduction</a><a href="#home" data-s="home">Home</a><a href="#tools" data-s="tools">Tools</a><a href="#history" data-s="history">History</a><a href="#projects" data-s="projects">Projects</a><a href="#resume" data-s="resume">Résumé</a><a href="#about" data-s="about">About</a><a href="#contact" data-s="contact">Contact</a></div>
 <div class="navr"><button class="btn kbtn" id="kbtn" aria-label="Search tools">🔎 <span class="t">Search tools</span> <span class="kbd">Ctrl K</span></button><button class="btn authbtn" id="authbtn" aria-label="Sign in or manage account">👤 <span class="t">Sign in</span></button><button class="iconbtn" id="theme" aria-label="Switch light or dark theme">◐</button><span class="pal"><button class="iconbtn" id="palbtn" aria-haspopup="true" aria-expanded="false" aria-label="Choose a colour theme">✦</button><div class="palmenu" id="palmenu"></div></span></div></nav>
 <main id="top">
 
+<section class="page" data-page="intro" id="p-intro"><div class="in-wrap">
+<p class="in-eye">TOOLS · PROJECTS · AI/ML</p>
+<h1>Hi, I’m Prateek. I build <em>useful</em> things with curiosity.</h1>
+<p class="in-sub">An aspiring AI/ML developer exploring practical ideas, thoughtful interfaces and small tools that make everyday work easier.</p>
+<div class="in-cta"><a class="in-btn gold" href="#tools">Try the tools</a><a class="in-btn" href="#projects">See projects</a><a class="in-btn" href="#home">Go to Home</a></div><h2 class="in-h">Explore the site</h2><div class="in-grid"><a class="in-card" href="#home"><b><i>⌂</i>Home</b><span>Meet the site at a glance, with my current interests. Popular tools are ready to open from there.</span><u>Open →</u></a><a class="in-card" href="#tools"><b><i>▦</i>Tools</b><span>Free tools for photos, PDFs, documents, QR codes and more. Search or filter to find the one you need.</span><u>Open →</u></a><a class="in-card" href="#history"><b><i>🕘</i>History</b><span>Look back at your recent tool activity. It helps you jump back into what you were doing.</span><u>Open →</u></a><a class="in-card" href="#projects"><b><i>◈</i>Projects</b><span>See what I have been building and experimenting with. A closer look at my ideas in action.</span><u>Open →</u></a><a class="in-card" href="#resume"><b><i>▤</i>Résumé</b><span>My skills and background in one place. A quick read if you want to know what I can do.</span><u>Open →</u></a><a class="in-card" href="#about"><b><i>◉</i>About</b><span>Learn who I am and what keeps me curious. The story behind the work.</span><u>Open →</u></a><a class="in-card" href="#contact"><b><i>✉</i>Contact</b><span>Have a question, idea or feedback? This is the place to reach me.</span><u>Open →</u></a><a class="in-card" href="#legal"><b><i>§</i>Terms & Privacy</b><span>Read the rules for using the site. It also explains how your information is handled.</span><u>Open →</u></a></div></div></section>
 <section class="page" data-page="home" id="p-home">
 <div class="hero"><div>
 <span class="status"><span class="dot"></span>Open to what’s next</span>
@@ -502,7 +533,7 @@ const inr=n=>isFinite(n)?n.toLocaleString('en-IN',{maximumFractionDigits:2}):'�
 const kv=a=>a.map(([l,v])=>`<div><span>${l}</span><b>${v}</b></div>`).join('');
 const orow=(l,x)=>`<div class="out"><span><small class="mono">${l}</small><br>${esc(x)}</span><button data-copy="${esc(x)}">Copy</button></div>`;
 const store={get(k,d){try{const v=JSON.parse(localStorage.getItem(k));return v==null?d:v}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
-const root=document.documentElement;try{const s=localStorage.getItem('theme'),p=localStorage.getItem('palette');if(s)root.dataset.theme=s;if(p)root.dataset.palette=p}catch(e){}
+const root=document.documentElement;try{const s=localStorage.getItem('theme'),p=localStorage.getItem('palette2');if(s)root.dataset.theme=s;if(p)root.dataset.palette=p}catch(e){}
 $('#theme').onclick=()=>{const n=root.dataset.theme==='light'?'dark':'light';root.dataset.theme=n;try{localStorage.setItem('theme',n)}catch(e){}};
 const loadImg=f=>new Promise((res,rej)=>{const i=new Image;i.onload=()=>res(i);i.onerror=rej;i.src=URL.createObjectURL(f)});
 let files=[];
@@ -556,6 +587,18 @@ $('#cf').onchange=async e=>{if(e.target.files[0]){im=await loadImg(e.target.file
 cv.onpointerdown=e=>{d=[e.clientX,e.clientY];cv.setPointerCapture(e.pointerId);cv.style.cursor='grabbing'};cv.onpointerup=()=>{d=null;cv.style.cursor='grab'};
 cv.onpointermove=e=>{if(!d||!im)return;const k=cv.width/cv.clientWidth,W=cv.width,H=cv.height,s=Math.max(W/im.width,H/im.height)*Z(),ow=im.width*s-W,oh=im.height*s-H;if(ow>0)fx=Math.min(1,Math.max(0,fx-(e.clientX-d[0])*k/ow));if(oh>0)fy=Math.min(1,Math.max(0,fy-(e.clientY-d[1])*k/oh));d=[e.clientX,e.clientY];draw(cv.getContext('2d'),W,H)};
 const out=async(t,n)=>{if(!im)return toast('Choose an image first');const W=+$('#ow').value||1080,H=Math.round(W/R()),c=document.createElement('canvas');c.width=W;c.height=H;draw(c.getContext('2d'),W,H);dl(await toBlob(c,t,.92),n)};$('#dp').onclick=()=>out('image/png','crop.png');$('#dj').onclick=()=>out('image/jpeg','crop.jpg');size()}},
+shield:{n:'ID Copy Shield',i:'🛡️',c:'life',h:42,d:'Watermark and black out ID copies before you share them.',run(el){el.innerHTML=`<div class='row'><input class='field' id='sf' type='file' accept='image/*' style='width:100%;min-width:0'></div><div class='row'><input class='field' id='sp' maxlength='60' placeholder='Who and why, e.g. ABC College admission' style='width:100%'></div><p class='note'>Drag on the picture to black out numbers or details. Your file stays on this device.</p><canvas id='sc' width='0' height='0' style='max-width:100%;touch-action:none;cursor:crosshair'></canvas><div class='row'><button class='btn' id='su'>Undo box</button><button class='btn primary' id='sd'>Download safe copy</button></div>`;
+const c=$('#sc'),x=c.getContext('2d');let img,B=[],s=null,cur=null;
+const at=e=>{const r=c.getBoundingClientRect();return[(e.clientX-r.left)*c.width/r.width,(e.clientY-r.top)*c.height/r.height]};
+const paint=()=>{if(!img)return;x.drawImage(img,0,0,c.width,c.height);x.fillStyle='#000';for(const b of cur?[...B,cur]:B)x.fillRect(...b);
+const t='ONLY FOR '+($('#sp').value.trim()||'VERIFICATION').toUpperCase()+' · '+new Date().toLocaleDateString('en-IN'),f=Math.max(14,c.width/34),d=Math.hypot(c.width,c.height);
+x.save();x.translate(c.width/2,c.height/2);x.rotate(-.45);x.font='700 '+f+'px sans-serif';x.fillStyle='rgba(120,120,120,.45)';x.strokeStyle='rgba(255,255,255,.35)';const w=x.measureText(t).width+f*3;
+for(let y=-d/2,r=0;y<d/2;y+=f*4,r++)for(let q=-d/2-(r%2)*w/2;q<d/2;q+=w){x.strokeText(t,q,y);x.fillText(t,q,y)}x.restore()};
+$('#sf').onchange=e=>{const file=e.target.files[0];if(!file)return;const i=new Image();i.onload=()=>{const k=Math.min(1,2000/Math.max(i.width,i.height));c.width=Math.round(i.width*k);c.height=Math.round(i.height*k);img=i;B=[];paint();URL.revokeObjectURL(i.src)};i.onerror=()=>toast('Could not open that image');i.src=URL.createObjectURL(file)};
+$('#sp').oninput=paint;c.onpointerdown=e=>{if(!img)return;c.setPointerCapture(e.pointerId);s=at(e)};
+c.onpointermove=e=>{if(!s)return;const p=at(e);cur=[Math.min(s[0],p[0]),Math.min(s[1],p[1]),Math.abs(p[0]-s[0]),Math.abs(p[1]-s[1])];paint()};
+c.onpointerup=c.onpointercancel=()=>{if(cur&&cur[2]>3&&cur[3]>3)B.push(cur);s=cur=null;paint()};
+$('#su').onclick=()=>{B.pop();paint()};$('#sd').onclick=async()=>{if(!img)return toast('Choose an image first');dl(await toBlob(c,'image/jpeg',.92),'id-safe-copy.jpg')}}},
 qr:{n:'QR code & UPI link generator',i:'📱',c:'life',h:140,d:'QR codes for links, text or a UPI payment.',run(el){el.innerHTML=`<div class='row'><select id='qm'><option value='t'>Text / URL</option><option value='u'>UPI payment</option></select></div><div id='qt'><textarea class='field' id='qv' placeholder='https://example.com' style='min-height:80px'></textarea></div><div id='qu' style='display:none'><div class='row'><input class='field' id='ua' placeholder='UPI ID e.g. name@bank' style='flex:1'><input class='field' id='un' placeholder='Payee name' style='flex:1'></div><div class='row'><input class='field' id='um' type='number' placeholder='Amount ₹ (optional)' style='width:170px'><input class='field' id='uo' placeholder='Note (optional)' style='flex:1'></div></div><canvas id='qc' style='display:block;margin:12px auto;border-radius:14px;width:280px;max-width:100%'></canvas><div class='out'><span id='ql' style='font-size:12px'></span><button id='qk'>Copy link</button></div><button class='btn primary' id='qd'>Download PNG</button>`;
 const g=i=>$('#'+i).value.trim(),val=()=>{if($('#qm').value!='u')return g('qv');const a=g('ua');return a?'upi://pay?pa='+encodeURIComponent(a).replace(/%40/g,'@')+'&pn='+encodeURIComponent(g('un'))+(g('um')?'&am='+g('um'):'')+'&cu=INR'+(g('uo')?'&tn='+encodeURIComponent(g('uo')):''):''};
 const gen=()=>{const s=val(),c=$('#qc'),x=c.getContext('2d');$('#ql').textContent=s;if(!s){c.width=c.height=0;return}if(!window.qrcode)return toast('QR library failed to load');try{const q=qrcode(0,'M');q.addData(s);q.make();const n=q.getModuleCount(),m=8,k=(n+8)*m;c.width=c.height=k;x.fillStyle='#fff';x.fillRect(0,0,k,k);x.fillStyle='#000';for(let r=0;r<n;r++)for(let j=0;j<n;j++)if(q.isDark(r,j))x.fillRect((j+4)*m,(r+4)*m,m,m)}catch(e){toast('Too much text for a QR code')}};
@@ -716,22 +759,22 @@ const side=$('#side'),scrim=$('#scrim'),setSide=o=>{side.classList.toggle('show'
 document.addEventListener('click',e=>{const c=e.target.closest('[data-copy]');if(c){copy(c.dataset.copy);return}const o=e.target.closest('[data-open]');if(o){last=o;setSide(false);const k=o.dataset.open,h='#tools/'+k;if(location.hash===h)openTool(k);else location.hash=h}});
 
 /* ---------- pages & routing ---------- */
-const PG=[['home','⌂','Home','Home'],['tools','▦','Tools','Tools'],['history','🕘','History','History'],['projects','◈','Projects','Projects'],['resume','▤','Résumé','Résumé'],['about','◉','About','About'],['contact','✉','Contact','Contact'],['legal','§','Terms & Privacy','Terms & Privacy']],PAGES=PG.map(p=>p[0]);
+const PG=[['intro','✦','Introduction','Introduction'],['home','⌂','Home','Home'],['tools','▦','Tools','Tools'],['history','🕘','History','History'],['projects','◈','Projects','Projects'],['resume','▤','Résumé','Résumé'],['about','◉','About','About'],['contact','✉','Contact','Contact'],['legal','§','Terms & Privacy','Terms & Privacy']],PAGES=PG.map(p=>p[0]);
 side.innerHTML=`<a class="sbrand" href="#home"><span class="mark"><img src="https://user80211.na.imgto.link/public/20261221/cd76b1fcf3fd245af535aeaa-gemini-generated-image-95d4919e7479fee5.avif" alt="Pratqzs logo" width="78" height="78"></span>prateek<span style="color:var(--muted)">.dev</span></a><div class="slabel">Pages</div>${PG.map(([id,ic,l])=>`<a class="slink" data-s="${id}" href="#${id}"><span>${ic}</span>${l}</a>`).join('')}${Object.entries(CATS).filter(([k])=>k!='all').map(([ck,cl])=>`<div class="slabel">${cl}</div>`+Object.entries(T).filter(([k,t])=>t.c==ck).map(([k,t])=>`<button class="slink" data-open="${k}"><span>${t.i}</span>${t.n}</button>`).join('')).join('')}<div class="sfoot">Everything runs locally in your browser.</div>`;
 $('#menu').onclick=()=>setSide(true);scrim.onclick=()=>setSide(false);side.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>setSide(false)));
 function show(p){const changed=p!==curPage;curPage=p;$$('.page').forEach(s=>s.classList.toggle('active',s.dataset.page===p));$$('[data-s]').forEach(a=>{const on=a.dataset.s===p;if(a.classList.contains('slink'))a.classList.toggle('active',on);else a.classList.toggle('on',on)});
 document.title=p=='home'?'Pratqzs : Tools/Utilities':PG.find(x=>x[0]==p)[3]+' | Pratqzs : Tools/Utilities';if(changed)window.scrollTo({top:0,behavior:'auto'});if(p=='history'&&accReady)renderHist()}
 function route(){const [pg,tk]=location.hash.replace(/^#\/?/,'').split('/');
 if(tk&&T[tk]&&pg==='tools'){if(!curPage)show('tools');openTool(tk);return}
-const p=PAGES.includes(pg)?pg:'home';if(p!==curPage)show(p);if(modal.classList.contains('open'))closeModal()}
+const p=PAGES.includes(pg)?pg:pg?'home':'intro';if(p!==curPage)show(p);if(modal.classList.contains('open'))closeModal()}
 addEventListener('hashchange',route);
 
 /* ---------- misc ---------- */
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
 $$('.reveal').forEach(el=>io.observe(el));
-const P={midnight:['Midnight','#a89bff'],golden:['Golden','#f2c46c'],vibrant:['Vibrant','#ff79c6'],rose:['Rose','#ff91b4'],ocean:['Ocean','#6cc4f2']},pm=$('#palmenu');
+const P={noir:['Noir Gold','#e8b04b'],midnight:['Midnight','#a89bff'],golden:['Golden','#f2c46c'],vibrant:['Vibrant','#ff79c6'],rose:['Rose','#ff91b4'],ocean:['Ocean','#6cc4f2']},pm=$('#palmenu');
 pm.innerHTML=Object.entries(P).map(([k,[n,c]])=>`<button data-p="${k}" style="--s:${c}"><i></i>${n}</button>`).join('');
-const setP=p=>{root.dataset.palette=P[p]?p:'golden';try{localStorage.setItem('palette',root.dataset.palette)}catch(e){}pm.querySelectorAll('button').forEach(b=>b.classList.toggle('sel',b.dataset.p===root.dataset.palette))};
+const setP=p=>{root.dataset.palette=P[p]?p:'noir';try{localStorage.setItem('palette2',root.dataset.palette)}catch(e){}pm.querySelectorAll('button').forEach(b=>b.classList.toggle('sel',b.dataset.p===root.dataset.palette))};
 pm.querySelectorAll('button').forEach(b=>b.onclick=()=>setP(b.dataset.p));
 $('#palbtn').onclick=e=>{e.stopPropagation();const o=!pm.classList.contains('show');pm.classList.toggle('show',o);e.currentTarget.setAttribute('aria-expanded',o)};document.addEventListener('click',()=>pm.classList.remove('show'));setP(root.dataset.palette);
 $('#printbtn').onclick=()=>print();
@@ -742,6 +785,7 @@ route();
 
 /* ---------- accounts (sign up / sign in / Google) ---------- */
 const GOOGLE_CLIENT_ID='';/* paste your Google OAuth "Web application" client ID here to turn on Google login */
+if(GOOGLE_CLIENT_ID){const g=document.createElement('script');g.src='https://accounts.google.com/gsi/client';g.async=true;document.head.appendChild(g)}
 const te=new TextEncoder(),b64=u=>btoa(String.fromCharCode(...u)),unb=x=>Uint8Array.from(atob(x),c=>c.charCodeAt(0));
 const kdf=async(pw,salt)=>{const k=await crypto.subtle.importKey('raw',te.encode(pw),'PBKDF2',false,['deriveBits']);return new Uint8Array(await crypto.subtle.deriveBits({name:'PBKDF2',hash:'SHA-256',salt,iterations:150000},k,256))};
 const users=()=>store.get('users',{}),sess=()=>store.get('session',null);
@@ -795,7 +839,7 @@ const ABPHOTO="data:image/webp;base64,UklGRoiQAABXRUJQVlA4IHyQAADQTgSdASpdA9sDPk
 /* ===== VISUAL REDESIGN LAYER ===== */
 (()=>{
 const R=document.documentElement,still=matchMedia('(prefers-reduced-motion:reduce)').matches,fine=matchMedia('(pointer:fine)').matches;
-const cv=document.createElement('canvas');cv.className='x-sky';cv.setAttribute('aria-hidden','true');document.querySelector('.gridbg').before(cv);
+const cv=document.createElement('canvas');cv.className='x-sky';cv.setAttribute('aria-hidden','true');document.querySelector('.gridbg').before(cv);const gr=document.createElement('div');gr.id='in-grid';cv.before(gr);
 const g=cv.getContext('2d');let W,H,P=[],C={},pal,light,raf,last=0,star=null;
 const rnd=(a,b)=>a+Math.random()*(b-a);
 function setup(){const s=getComputedStyle(R),v=n=>s.getPropertyValue(n).trim();
@@ -817,7 +861,8 @@ function draw(t){g.clearRect(0,0,W,H);const k=light?.6:1,T=t/1000;
   else if(pal==='golden')dot((q.x+T*9*q.s)%W,q.y+Math.sin(T*q.s+q.p)*18,q.r,C.a,tw*.7*k);
   else if(pal==='rose'){g.globalAlpha=.55*k;g.fillStyle=C.a;g.beginPath();g.ellipse((q.x+T*14*q.s+Math.sin(T+q.p)*30)%W,(q.y+T*26*q.s)%H,q.r*3.2,q.r*1.7,T*q.s+q.p,0,7);g.fill()}
   else if(pal==='ocean'){g.globalAlpha=.4*k;g.strokeStyle=C.a;g.beginPath();g.arc(q.x+Math.sin(T+q.p)*8,H-(H-q.y+T*28*q.s)%H,q.r*2.2,0,7);g.stroke()}
-  else{g.globalAlpha=tw*.6*k;g.fillStyle=q.p>3.5?C.a:C.c;g.fillRect((q.x+T*140*q.s)%(W+80)-80,q.y,q.r*22,1.4)}}
+  else if(pal==='noir'){const x=q.x+Math.sin(T*q.s+q.p)*14,y=(q.y+T*(14+q.s*26))%H;dot(x,y,q.r*.7,C.a,(.35+.5*tw)*(light?.8:1))}
+  else if(pal==='vibrant'){g.globalAlpha=tw*.6*k;g.fillStyle=q.p>3.5?C.a:C.c;g.fillRect((q.x+T*140*q.s)%(W+80)-80,q.y,q.r*22,1.4)}}
  if(pal==='midnight'&&!still){if(!star&&Math.random()<.006)star={x:rnd(W*.2,W),y:rnd(0,H*.4),t:T};
   if(star){const a=T-star.t,x=star.x-a*520,y=star.y+a*230;g.globalAlpha=Math.max(0,1-a)*k;g.strokeStyle=light?C.a:'#fff';g.lineWidth=1.6;g.beginPath();g.moveTo(x,y);g.lineTo(x+90,y-40);g.stroke();g.lineWidth=1;if(a>1)star=null}}
  g.globalAlpha=1}
@@ -848,6 +893,57 @@ if(fine&&!still){let tilted;document.addEventListener('pointermove',e=>{
  const c=e.target.closest&&e.target.closest('.card,.proj,.ab-cert');if(tilted&&tilted!==c)tilted.style.transform='';tilted=c;
  if(c){const r=c.getBoundingClientRect();c.style.transform=`perspective(900px) rotateX(${(.5-(e.clientY-r.top)/r.height)*7}deg) rotateY(${((e.clientX-r.left)/r.width-.5)*7}deg) translateY(-6px)`}});
  document.addEventListener('pointerleave',()=>{if(tilted)tilted.style.transform=''})}
+})();
+</script>
+<script>
+(()=>{const page=document.getElementById('p-intro'),cv=document.createElement('canvas');cv.id='in-net';cv.setAttribute('aria-hidden','true');document.querySelector('.gridbg').before(cv);
+const g=cv.getContext('2d'),still=matchMedia('(prefers-reduced-motion:reduce)').matches,m={x:-999,y:-999};let W,H,P,raf;
+function size(){const d=Math.min(devicePixelRatio||1,1.5);W=innerWidth;H=innerHeight;cv.width=W*d;cv.height=H*d;g.setTransform(d,0,0,d,0,0);
+ P=Array.from({length:Math.min(W<600?45:170,W*H/9000|0)},()=>({x:Math.random()*W,y:Math.random()*H,vx:(Math.random()-.5)*.35,vy:(Math.random()-.5)*.35,ox:0,oy:0}))}
+function line(a,b,c,d,al){g.globalAlpha=al;g.beginPath();g.moveTo(a,b);g.lineTo(c,d);g.stroke()}
+function draw(){g.clearRect(0,0,W,H);g.strokeStyle=g.fillStyle=getComputedStyle(document.documentElement).getPropertyValue('--accent');
+ for(const p of P){if(!still){p.x=(p.x+p.vx+W)%W;p.y=(p.y+p.vy+H)%H}
+  const dx=m.x-p.x,dy=m.y-p.y,near=Math.max(0,1-Math.hypot(dx,dy)/240);p.ox+=(dx*near*.35-p.ox)*.08;p.oy+=(dy*near*.35-p.oy)*.08;p.X=p.x+p.ox;p.Y=p.y+p.oy;
+  g.globalAlpha=.55;g.beginPath();g.arc(p.X,p.Y,1.8,0,7);g.fill();
+  const c=Math.hypot(m.x-p.X,m.y-p.Y);if(c<200)line(p.X,p.Y,m.x,m.y,(1-c/200)*.6)}
+ for(let i=0;i<P.length;i++)for(let j=i+1;j<P.length;j++){const a=P[i],b=P[j],d=Math.hypot(a.X-b.X,a.Y-b.Y);if(d<125)line(a.X,a.Y,b.X,b.Y,(1-d/125)*.4)}}
+function loop(){draw();raf=requestAnimationFrame(loop)}
+function run(){cancelAnimationFrame(raf);if(!page.classList.contains('active')||document.hidden)return;still?draw():loop()}
+addEventListener('pointermove',e=>{m.x=e.clientX;m.y=e.clientY},{passive:true});
+for(const ev of ['pointercancel','blur'])addEventListener(ev,()=>m.x=m.y=-999);
+new MutationObserver(run).observe(page,{attributes:true,attributeFilter:['class']});
+new MutationObserver(run).observe(document.documentElement,{attributes:true});
+document.addEventListener('visibilitychange',run);addEventListener('resize',()=>{size();run()});size();run()})();
+</script>
+<style>
+.mact{margin-left:auto;display:flex;gap:6px;margin-right:8px}.mact button{font-size:13px;padding:6px 10px}
+.shelf{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:18px 0;font-size:14px;color:var(--muted)}.shelf:empty{display:none}
+</style>
+<script>
+(()=>{
+const pins=()=>store.get('pins',[]).filter(k=>T[k]),recent=()=>store.get('recent',[]).filter(k=>T[k]);
+const acts=document.createElement('div');acts.className='mact';
+acts.innerHTML='<button class="iconbtn" type="button"></button><button class="iconbtn" type="button">Copy link</button>';
+const [pin,link]=acts.children,x=modal.querySelector('.close');x.before(acts);
+const shelves=['#popgrid','#chips'].map(sel=>{const d=document.createElement('div');d.className='shelf';const a=$(sel);(sel=='#chips'?a.closest('.toolbar'):a).before(d);return d});
+function paint(){
+ const k=modal.dataset.k;acts.hidden=!T[k];
+ if(T[k]){const on=pins().includes(k);pin.textContent=on?'★ Pinned':'☆ Pin';pin.setAttribute('aria-pressed',on)}
+ const p=pins(),r=recent().filter(k=>!p.includes(k)).slice(0,4);
+ const row=(l,a)=>a.length?`<span>${l}</span>`+a.map(k=>`<a class="chipbtn" href="#tools/${k}">${T[k].i} ${T[k].n}</a>`).join(''):'';
+ shelves.forEach(d=>d.innerHTML=row('Pinned',p)+row('Recent',r));
+}
+const seen=()=>{const k=modal.dataset.k;if(T[k])store.set('recent',[k,...recent().filter(a=>a!==k)].slice(0,6));paint()};
+new MutationObserver(seen).observe(modal,{attributes:true,attributeFilter:['data-k']});
+pin.onclick=()=>{const k=modal.dataset.k,p=pins();store.set('pins',p.includes(k)?p.filter(a=>a!==k):[...p,k]);paint()};
+link.onclick=()=>copy(location.href.split('#')[0]+'#tools/'+modal.dataset.k);
+document.addEventListener('keydown',e=>{
+ const open=modal.classList.contains('open');
+ if(e.key=='/'&&!open&&!e.ctrlKey&&!e.metaKey&&!e.target.closest('input,textarea,select,[contenteditable]')){e.preventDefault();openLauncher()}
+ if(e.key=='Tab'&&open){const f=[...modal.querySelectorAll('a[href],button,input,select,textarea,[tabindex],[contenteditable]')].filter(n=>!n.disabled&&n.tabIndex>=0&&n.getClientRects().length);if(!f.length)return;
+  const a=f[0],z=f[f.length-1];if(!modal.contains(document.activeElement)||(e.shiftKey?document.activeElement==a:document.activeElement==z)){e.preventDefault();(e.shiftKey?z:a).focus()}}
+});
+seen();
 })();
 </script>
 </body></html>

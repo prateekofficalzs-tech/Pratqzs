@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Page not found | Pratqzs</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;min-height:100dvh;display:grid;place-items:center;overflow-x:hidden;background:radial-gradient(circle at 50% 30%,#2a2012,#0b0a0a 60%);color:#f4efe6;font:17px/1.6 system-ui,sans-serif;text-align:center}
+main{padding:24px;max-width:600px;position:relative}
+h1{margin:0;font-size:clamp(96px,30vw,200px);line-height:1;color:#e8b04b;text-shadow:0 0 40px #e8b04b66}
+h2{margin:8px 0;font-size:clamp(24px,6vw,36px)}
+p{color:#a39d92}
+nav{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin-top:28px}
+a{padding:13px 24px;border-radius:10px;border:1px solid #e8b04b40;color:#f4efe6;text-decoration:none;font-weight:700}
+a:first-child{background:#e8b04b;color:#0b0a0a}
+a:hover,a:focus-visible{border-color:#e8b04b;outline:2px solid #e8b04b;outline-offset:2px}
+i{position:fixed;top:-10px;width:3px;height:3px;border-radius:50%;background:#e8b04b;animation:fall linear infinite;pointer-events:none}
+@keyframes fall{to{transform:translateY(110vh)}}
+@media(prefers-reduced-motion:reduce){i{display:none}}
+</style>
+</head>
+<body>
+<main>
+<h1>404</h1>
+<h2>This page drifted away</h2>
+<p>The link may be broken, or the page may have moved.</p>
+<nav>
+<a href="/">Go to Home</a>
+<a href="/#tools">Browse tools</a>
+<a href="/#contact">Report a broken link</a>
+</nav>
+</main>
+<script>
+for(let n=0;n<35;n++){const i=document.createElement('i');i.style.cssText=`left:${Math.random()*100}vw;opacity:${.3+Math.random()*.6};animation-duration:${7+Math.random()*9}s;animation-delay:-${Math.random()*16}s`;document.body.append(i)}
+</script>
+</body>
+</html>
